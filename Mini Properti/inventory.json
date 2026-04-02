@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1775088022,
+        "nama": "Rumah Modern",
+        "foto": "https://marketplace.canva.com/nACjU/MAEFi6nACjU/1/tl/canva-beautiful-modern-house-MAEFi6nACjU.jpg",
+        "jenis": "Rumah",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1775089268,
+        "nama": "Tanah Luas",
+        "foto": "https://infobanknews.com/wp-content/uploads/2025/07/Screenshot_20250730_212152_Google.jpg",
+        "jenis": "Tanah",
+        "status": "Terjual"
+    },
+    {
+        "id": 1775089346,
+        "nama": "Ruko Minimalis",
+        "foto": "https://www.prosperajaya.com/images/artikel/Ruko-1-Lantai.jpg",
+        "jenis": "Ruko",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1775091390,
+        "nama": "Ruko Modern",
+        "foto": "https://rhdesainrumah.id/wp-content/uploads/2025/05/579-hera-ruko-minimalis-2-lantai-krem.jpg",
+        "jenis": "Ruko",
+        "status": "Terjual"
+    }
+]
